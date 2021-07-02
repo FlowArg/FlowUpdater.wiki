@@ -3,7 +3,7 @@ In this page, there are all the instructions to setup your project to use **Flow
 
 ## Introduction
 I highly recommand to use a Build Tools like [Gradle](https://docs.gradle.org/current/userguide/userguide.html) or [Maven](https://maven.apache.org).
-It helps in the management of dependencies. Fast, easy and useful. Here is the last version of **FlowUpdater**:
+It helps in the management of dependencies and the build compilation of your project. Fast, easy and useful. Here is the last version of **FlowUpdater**:
 
 [version]: https://img.shields.io/maven-central/v/fr.flowarg/flowupdater.svg?label=Download
 [download]: https://search.maven.org/search?q=g:%22fr.flowarg%22%20AND%20a:%22flowupdater%22
