@@ -59,3 +59,35 @@ dependencies {
     </dependency>
 </dependencies>
 ```
+
+### Without a build tools
+Anyway, if you want to setup a project with **FlowUpdater** without a build tools, check that:
+
+Get **FlowUpdater** from **GitHub** or **MavenCentral**:
+
+:arrow_forward:  https://github.com/FlowArg/FlowUpdater/releases/
+
+:arrow_forward:  https://repo1.maven.org/maven2/fr/flowarg/flowupdater/
+
+
+There are the required libraries to use **FlowUpdater**:
+
+:arrow_forward:  https://repo1.maven.org/maven2/com/google/code/gson/gson/2.8.7/gson-2.8.7.jar
+
+:arrow_forward:  https://repo1.maven.org/maven2/fr/flowarg/flowmultitools/1.3.3/flowmultitools-1.3.3.jar
+
+:arrow_forward:  https://repo1.maven.org/maven2/org/apache/commons/commons-compress/1.20/commons-compress-1.20.jar
+
+
+If you want to use my custom **OpenLauncherLib** (support forge 1.13.+ and had some fixes):
+
+:arrow_forward:  https://repo1.maven.org/maven2/fr/flowarg/openlauncherlib/3.1.7/openlauncherlib-3.1.7.jar
+
+
+If you want to add plugins to **FlowUpdater** :
+
+**I highly recommand the use of a build tools, there are a lot of dependencies.**
+
+:arrow_forward:  https://github.com/FlowArg/FlowUpdater/releases/download/v1.4.3/flowupdater-curseforgeplugin-2.0.0.jar
+
+:arrow_forward:  https://github.com/FlowArg/FlowUpdater/releases/download/v1.4.3/flowupdater-optifineplugin-2.0.0.jar
