@@ -15,7 +15,7 @@ Then, check the usage section for your case.
 **OptifinePlugin** uses [OkHttp 3.14](https://github.com/square/okhttp/tree/okhttp_3.14.x).
 
 ## Donate
-If you want to contribute to the project, please consider providing me with some support: https://paypal.me/Philouse
+My work is free, if you want to contribute to the project, please consider providing me with some support: https://paypal.me/Philouse
 
 ## Discord Support
 Join the Discord server for support, help and to discuss about the contribution: https://discord.gg/yvv78kV
