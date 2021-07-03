@@ -3,20 +3,20 @@
 * [Setup](https://github.com/FlowArg/FlowUpdater/wiki/Setup)
 
 # Basic Usage
-* [Vanilla](https://github.com/FlowArg/FlowUpdater/wiki/Vanilla)
-* [Forge](https://github.com/FlowArg/FlowUpdater/wiki/Forge)
-* [MCP](https://github.com/FlowArg/FlowUpdater/wiki/MCP)
-* [Fabric](https://github.com/FlowArg/FlowUpdater/wiki/Fabric)
-* [External Files](https://github.com/FlowArg/FlowUpdater/wiki/ExternalFiles)
-* [Post Executions](https://github.com/FlowArg/FlowUpdater/wiki/PostExecutions)
+* [Vanilla](https://github.com/FlowArg/FlowUpdater/wiki/Vanilla) :x:
+* [Forge](https://github.com/FlowArg/FlowUpdater/wiki/Forge) :x:
+* [MCP](https://github.com/FlowArg/FlowUpdater/wiki/MCP) :x:
+* [Fabric](https://github.com/FlowArg/FlowUpdater/wiki/Fabric) :x:
+* [External Files](https://github.com/FlowArg/FlowUpdater/wiki/ExternalFiles) :x:
+* [Post Executions](https://github.com/FlowArg/FlowUpdater/wiki/PostExecutions) :x:
 
 # Advanced features
-* [Custom Logger](https://github.com/FlowArg/FlowUpdater/wiki/CustomLogger)
-* [UpdaterOptions](https://github.com/FlowArg/FlowUpdater/wiki/UpdaterOptions)
-* [IProgressCallback](https://github.com/FlowArg/FlowUpdater/wiki/IProgressCallback)
-* [ModPacks](https://github.com/FlowArg/FlowUpdater/wiki/ModPacks)
-* [Custom Assets/Libraries](https://github.com/FlowArg/FlowUpdater/wiki/CustomAssetsLibraries)
+* [Custom Logger](https://github.com/FlowArg/FlowUpdater/wiki/CustomLogger) :x:
+* [UpdaterOptions](https://github.com/FlowArg/FlowUpdater/wiki/UpdaterOptions) :x:
+* [IProgressCallback](https://github.com/FlowArg/FlowUpdater/wiki/IProgressCallback) :x:
+* [ModPacks](https://github.com/FlowArg/FlowUpdater/wiki/ModPacks) :x:
+* [Custom Assets/Libraries](https://github.com/FlowArg/FlowUpdater/wiki/CustomAssetsLibraries) :x:
 
 # Extend API
-* [Custom ModFileDeleter](https://github.com/FlowArg/FlowUpdater/wiki/CustomModFileDeleter)
-* [Custom Forge Version](https://github.com/FlowArg/FlowUpdater/wiki/CustomForgeVersion)
+* [Custom ModFileDeleter](https://github.com/FlowArg/FlowUpdater/wiki/CustomModFileDeleter) :x:
+* [Custom Forge Version](https://github.com/FlowArg/FlowUpdater/wiki/CustomForgeVersion) :x:
