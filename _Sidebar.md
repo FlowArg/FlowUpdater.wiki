@@ -11,8 +11,12 @@
 * [Post Executions](https://github.com/FlowArg/FlowUpdater/wiki/PostExecutions)
 
 # Advanced features
+* [Custom Logger](https://github.com/FlowArg/FlowUpdater/wiki/CustomLogger)
 * [UpdaterOptions](https://github.com/FlowArg/FlowUpdater/wiki/UpdaterOptions)
 * [IProgressCallback](https://github.com/FlowArg/FlowUpdater/wiki/IProgressCallback)
+* [ModPacks](https://github.com/FlowArg/FlowUpdater/wiki/ModPacks)
+* [Custom Assets/Libraries](https://github.com/FlowArg/FlowUpdater/wiki/CustomAssetsLibraries)
 
-# Extending API
+# Extend API
 * [Custom ModFileDeleter](https://github.com/FlowArg/FlowUpdater/wiki/CustomModFileDeleter)
+* [Custom Forge Version](https://github.com/FlowArg/FlowUpdater/wiki/CustomForgeVersion)
