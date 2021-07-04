@@ -11,7 +11,7 @@
 * [Post Executions](https://github.com/FlowArg/FlowUpdater/wiki/PostExecutions) :x:
 
 # Advanced features
-* [Custom Logger](https://github.com/FlowArg/FlowUpdater/wiki/CustomLogger) :x:
+* [Custom Logger](https://github.com/FlowArg/FlowUpdater/wiki/CustomLogger)
 * [UpdaterOptions](https://github.com/FlowArg/FlowUpdater/wiki/UpdaterOptions) :x:
 * [IProgressCallback](https://github.com/FlowArg/FlowUpdater/wiki/IProgressCallback) :x:
 * [ModPacks](https://github.com/FlowArg/FlowUpdater/wiki/ModPacks) :x:
