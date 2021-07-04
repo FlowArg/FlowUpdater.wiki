@@ -6,6 +6,8 @@ In this tutorial, you will learn how to use a custom logger on **FlowUpdater**.
 [Logger](https://github.com/FlowArg/FlowMultitools/tree/master/src/main/java/fr/flowarg/flowlogger/Logger.java) is the default implementation of the FlowMultitools Logger API.
 
 Everyone can create a custom implementation of the Logger API by creating a class implementing `ILogger` (or extending `Logger` if you want to keep some methods).
+
+# Example Usage
 This is a possible implementation's example:
 
 ```java
