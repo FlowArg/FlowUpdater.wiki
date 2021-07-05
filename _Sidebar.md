@@ -12,7 +12,7 @@
 
 # Advanced features
 * [Custom Logger](https://github.com/FlowArg/FlowUpdater/wiki/CustomLogger)
-* [UpdaterOptions](https://github.com/FlowArg/FlowUpdater/wiki/UpdaterOptions) :x:
+* [Updater Options](https://github.com/FlowArg/FlowUpdater/wiki/UpdaterOptions) :x:
 * [IProgressCallback](https://github.com/FlowArg/FlowUpdater/wiki/IProgressCallback) :x:
 * [ModPacks](https://github.com/FlowArg/FlowUpdater/wiki/ModPacks) :x:
 * [Custom Assets/Libraries](https://github.com/FlowArg/FlowUpdater/wiki/CustomAssetsLibraries) :x:
@@ -20,3 +20,4 @@
 # Extend API
 * [Custom ModFileDeleter](https://github.com/FlowArg/FlowUpdater/wiki/CustomModFileDeleter) :x:
 * [Custom Forge Version](https://github.com/FlowArg/FlowUpdater/wiki/CustomForgeVersion) :x:
+* [BuilderAPI](https://github.com/FlowArg/FlowUpdater/wiki/BuilderAPI)

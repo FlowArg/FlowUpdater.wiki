@@ -1,9 +1,9 @@
 # Custom Logger
-In this tutorial, you will learn how to use a custom logger on **FlowUpdater**.
+In this tutorial, you will learn how to use a custom logger on [`FlowUpdater`](https://github.com/FlowArg/FlowUpdater/tree/master/src/main/java/fr/flowarg/flowupdater/FlowUpdater.java).
 
 # Introduction
-[ILogger](https://github.com/FlowArg/FlowMultitools/tree/master/src/main/java/fr/flowarg/flowlogger/ILogger.java) is the basic class of the FlowMultitools Logger API.
-[Logger](https://github.com/FlowArg/FlowMultitools/tree/master/src/main/java/fr/flowarg/flowlogger/Logger.java) is the default implementation of the FlowMultitools Logger API.
+[`ILogger`](https://github.com/FlowArg/FlowMultitools/tree/master/src/main/java/fr/flowarg/flowlogger/ILogger.java) is the basic class of the FlowMultitools Logger API.
+[`Logger`](https://github.com/FlowArg/FlowMultitools/tree/master/src/main/java/fr/flowarg/flowlogger/Logger.java) is the default implementation of the FlowMultitools Logger API.
 
 Everyone can create a custom implementation of the Logger API by creating a class implementing `ILogger` (or extending `Logger` if you want to keep some methods).
 
@@ -75,7 +75,7 @@ public class MyLogger extends Logger
 ```
 Check all available methods in `ILogger` for more customization and `Logger` for usage.
 
-Then, just add an instance of your custom logger as a **FlowUpdater**'s argument:
+Then, just add an instance of your custom logger as a `FlowUpdater`'s argument:
 ```java
 class Test {
     public static void update() {
