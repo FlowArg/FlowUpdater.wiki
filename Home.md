@@ -21,4 +21,4 @@ My work is free, if you want to contribute to the project, please consider provi
 Join the Discord server for support, help and to discuss about the contribution: https://discord.gg/yvv78kV
 
 
-**:warning: THIS WIKI IS CURRENTLY IN W.I.P!!**
+**:warning: THIS WIKI IS CURRENTLY IN W.I.P!! :construction:**
