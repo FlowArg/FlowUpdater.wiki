@@ -14,6 +14,8 @@ Then, check the usage section for your case.
 
 **OptifinePlugin** uses [OkHttp 3.14](https://github.com/square/okhttp/tree/okhttp_3.14.x).
 
+This project requires at least Java 8.
+
 ## Donate
 My work is free, if you want to contribute to the project, please consider providing me with some support: https://paypal.me/Philouse
 
