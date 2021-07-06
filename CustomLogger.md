@@ -77,6 +77,11 @@ Check all available methods in `ILogger` for more customization and `Logger` for
 
 Then, just add an instance of your custom logger as a `FlowUpdater`'s argument:
 ```java
+import fr.flowarg.flowlogger.ILogger;
+import fr.flowarg.flowupdater.FlowUpdater;
+
+import java.nio.file.Paths;
+
 class Test {
     public static void update() {
         ILogger logger = new MyLogger(Paths.get("updater.log"), "Tutorial~");
