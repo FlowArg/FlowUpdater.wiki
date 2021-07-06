@@ -12,6 +12,9 @@ Build an `UpdaterOptions` object as a classic builder.
 Then, just add an instance of your freshly builded `UpdaterOptions` object as a FlowUpdater's argument:
 
 ```java
+import fr.flowarg.flowupdater.FlowUpdater;
+import fr.flowarg.flowupdater.utils.UpdaterOptions;
+
 class Test {
     public static void update() {
         UpdaterOptions options = new UpdaterOptions.UpdaterOptionsBuilder()
