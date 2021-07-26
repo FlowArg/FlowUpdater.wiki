@@ -4,7 +4,7 @@ In this tutorial, you will learn how to customize some **FlowUpdater**'s setting
 # Introduction
 [`UpdaterOptions`](https://github.com/FlowArg/FlowUpdater/tree/master/src/main/java/fr/flowarg/flowupdater/utils/UpdaterOptions.java) is a [buildable class only](https://github.com/FlowArg/FlowUpdater/wiki/BuilderAPI). Its builder is a static-class in `UpdaterOptions`.
 
-Please, refer to the [JavaDoc](https://flowarg.github.io/FlowUpdater/fr/flowarg/flowupdater/utils/UpdaterOptions.html) to see the utility of each parameter.
+Refer you to the [JavaDoc](https://flowarg.github.io/FlowUpdater/fr/flowarg/flowupdater/utils/UpdaterOptions.html) to see the utility of each parameter.
 
 # Example Usage
 

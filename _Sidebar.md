@@ -21,3 +21,7 @@
 * [Custom ModFileDeleter](https://github.com/FlowArg/FlowUpdater/wiki/CustomModFileDeleter) :x:
 * [Custom Forge Version](https://github.com/FlowArg/FlowUpdater/wiki/CustomForgeVersion) :x:
 * [BuilderAPI](https://github.com/FlowArg/FlowUpdater/wiki/BuilderAPI)
+
+# Troubleshooting
+* [CurseForge issues](https://github.com/FlowArg/FlowUpdater/wiki/CurseForgeIssues) :x:
+* [OptiFine issues](https://github.com/FlowArg/FlowUpdater/wiki/OptiFineIssues) :x:
