@@ -9,12 +9,10 @@ Then, check the usage section for your case.
 **FlowUpdater** has some dependencies: 
 * [Gson](https://github.com/Google/Gson)
 * [FlowMultitools](https://github.com/FlowArg/FlowMultitools)
+* [JUnit 5](https://junit.org/junit5/docs/current/user-guide/) (for tests only)
 
-**CurseForgePlugin** uses [CurseAPI](https://github.com/TheRandomLabs/CurseAPI).
-
-**OptifinePlugin** uses [OkHttp 3.14](https://github.com/square/okhttp/tree/okhttp_3.14.x).
-
-This project requires at least Java 8.
+This project requires at least Java 8 and works fine with Java 16.
+ATM, this project dosen't run on Java 17 because Gradle doesn't support Java 17 yet.
 
 ## Donate
 My work is free, if you want to contribute to the project, please consider providing me with some support: https://paypal.me/Philouse
