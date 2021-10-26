@@ -46,7 +46,7 @@ Get **FlowUpdater** from **GitHub** or **MavenCentral**:
 :arrow_forward:  https://repo1.maven.org/maven2/fr/flowarg/flowupdater/
 
 
-There are the required libraries to use **FlowUpdater**:
+These are the required libraries to use **FlowUpdater**:
 
 :arrow_forward:  https://repo1.maven.org/maven2/com/google/code/gson/gson/2.8.8/gson-2.8.8.jar
 
@@ -55,6 +55,6 @@ There are the required libraries to use **FlowUpdater**:
 :arrow_forward:  https://repo1.maven.org/maven2/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar
 
 
-If you want to use my custom **OpenLauncherLib** (support forge 1.13.+ and had some fixes):
+If you want to use my custom **OpenLauncherLib** (supports Forge 1.13.+, Fabric and has some fixes):
 
 :arrow_forward:  https://repo1.maven.org/maven2/fr/flowarg/openlauncherlib/3.2.2/openlauncherlib-3.2.2.jar
