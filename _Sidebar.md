@@ -20,7 +20,7 @@
 # Extend API
 * [Custom ModFileDeleter](https://github.com/FlowArg/FlowUpdater/wiki/CustomModFileDeleter) :x:
 * [Custom Forge Version](https://github.com/FlowArg/FlowUpdater/wiki/CustomForgeVersion) :x:
-* [BuilderAPI](https://github.com/FlowArg/FlowUpdater/wiki/BuilderAPI)
+* [BuilderAPI](https://github.com/FlowArg/FlowUpdater/wiki/BuilderAPI) :x:
 
 # Troubleshooting
 * [CurseForge issues](https://github.com/FlowArg/FlowUpdater/wiki/CurseForgeIssues) :x:
