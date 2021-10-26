@@ -18,8 +18,7 @@ import fr.flowarg.flowupdater.utils.UpdaterOptions;
 class Test {
     public static void update() {
         UpdaterOptions options = new UpdaterOptions.UpdaterOptionsBuilder()
-                .withEnableOptifineDownloaderPlugin(true) // optifine plugin must be loaded
-                .withEnableCurseForgePlugin(true) // curse forge plugin must be loaded
+                .withSilentRead(false) // enable logging messages at reading step
                 .build();
         FlowUpdater flowUpdater = new FlowUpdater.FlowUpdaterBuilder()
                 .withUpdaterOptions(options)
