@@ -9,7 +9,7 @@ Refer you to the [JavaDoc](https://flowarg.github.io/FlowUpdater/fr/flowarg/flow
 # Example Usage
 
 Build an `UpdaterOptions` object as a classic builder.
-Then, just add an instance of your freshly builded `UpdaterOptions` object as a FlowUpdater's argument:
+Then, just add an instance of your freshly built `UpdaterOptions` object as a FlowUpdater's argument:
 
 ```java
 import fr.flowarg.flowupdater.FlowUpdater;
