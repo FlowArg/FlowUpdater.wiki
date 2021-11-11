@@ -1,7 +1,7 @@
 # Introduction
 * [Home](https://github.com/FlowArg/FlowUpdater/wiki)
 * [Setup](https://github.com/FlowArg/FlowUpdater/wiki/Setup)
-* [1.4.x -> 1.5.x Migration](https://www.youtube.com/watch?v=-mlgjs8Ki6U) :x:
+* [1.4.x -> 1.5.x Migration](https://www.youtube.com/watch?v=-mlgjs8Ki6U)
 
 # Basic Usage
 * [Vanilla](https://github.com/FlowArg/FlowUpdater/wiki/Vanilla) :x:
