@@ -4,7 +4,7 @@
 * [1.4.x -> 1.5.x Migration](https://www.youtube.com/watch?v=-mlgjs8Ki6U)
 
 # Basic Usage
-* [Vanilla](https://github.com/FlowArg/FlowUpdater/wiki/Vanilla) :x:
+* [Vanilla](https://github.com/FlowArg/FlowUpdater/wiki/Vanilla)
 * [Forge](https://github.com/FlowArg/FlowUpdater/wiki/Forge) :x:
 * [MCP](https://github.com/FlowArg/FlowUpdater/wiki/MCP) :x:
 * [Fabric](https://github.com/FlowArg/FlowUpdater/wiki/Fabric) :x:
