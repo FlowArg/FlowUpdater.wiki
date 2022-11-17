@@ -25,18 +25,15 @@ public class Main
     public static void update() throws Exception
     {
         VanillaVersion vanillaVersion = new VanillaVersion.VanillaVersionBuilder()
-                .withVersionType(VersionType.VANILLA)
-                .withName("1.17.1")
+                .withName("1.19.2")
                 .build();
         FlowUpdater flowUpdater = new FlowUpdater.FlowUpdaterBuilder()
                 .withVanillaVersion(vanillaVersion)
                 .build();
-        flowUpdater.update(Paths.get("test"));
+        flowUpdater.update(Paths.get("test")); // Paths.get can be replaced with Path.of starting of Java 11
     }
 }
 ```
-In this case, `FlowUpdater` will download/update Minecraft 1.17.1 vanilla version.
+In this case, `FlowUpdater` will download/update Minecraft 1.19.2 vanilla version.
 
-Note: If you replace `"1.17.1"` by `"latest"`, `FlowUpdater` will download the latest release of the game. If you add `.withSnapshot(true)` in the `VanillaVersionBuilder` instance with `"latest"` as the version, `FlowUpdater` will download the latest snapshot of the game.
-
-If you want a Forge/Fabric/MCP version, just replace the `VersionType` by the correct one.
+Note: If you replace `"1.19.2"` by `"latest"`, `FlowUpdater` will download the latest release of the game. If you add `.withSnapshot(true)` in the `VanillaVersionBuilder` instance with `"latest"` as the version, `FlowUpdater` will download the latest snapshot of the game.
