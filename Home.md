@@ -11,8 +11,7 @@ Then, check the usage section for your case.
 * [FlowMultitools](https://github.com/FlowArg/FlowMultitools)
 * [JUnit 5](https://junit.org/junit5/docs/current/user-guide/) (for tests only)
 
-This project requires at least Java 8 and works fine with Java 16.
-ATM, this project dosen't run on Java 17 because Gradle doesn't support Java 17 yet.
+This project requires at least Java 8 and works with new Java version as well.
 
 ## Donate
 My work is free, if you want to contribute to the project, please consider providing me with some support: https://paypal.me/Philouse
